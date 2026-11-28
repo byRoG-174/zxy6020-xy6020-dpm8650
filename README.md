@@ -52,7 +52,7 @@
    - **Driver:** `SCPI PPS (scpi-pps)`
    - **Interface:** `TCP/IP` → `Raw TCP`
    - **IP / Port:** IP-адрес вашей ESP32 и порт `8888` (например, `192.168.1.68:8888`).
-3. Нажмите **Scan for devices using driver above** (устройство определяется как `MingHe,ZXY6020`).
+3. Нажмите **Scan for devices using driver above** (устройство определяется как 'MingHe,ZXY6020`(Пока не получилось этого добиться, определяется как PSU HP/Korad etc, возможно потребуется собрать свой билд SmuView).
 
 ---
 

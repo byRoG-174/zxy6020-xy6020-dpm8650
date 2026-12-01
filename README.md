@@ -15,6 +15,8 @@
 * **[Проверено на железе]** Протокол **MingHe (ZXY6020)** по UART (9600 бод).
 * **[В разработке / Экспериментально]** Поддержка профилей **XY6020 (Modbus RTU)** и **JUNTEK DPM8650**.
 * **[В разработке / WIP]** Эмуляция протокола **SCPI (IEEE 488.2)** поверх TCP (порт `8888`) для подключения к **sigrok / SmuView** (базовое определение устройства проходит, стабильный обмен данными в процессе доработки).
+<img width="120" height="200" alt="GitHub" src="https://github.com/user-attachments/assets/1602abea-28d7-4cdd-ae69-ebde02b74d38" />
+<img width="120" height="200" alt="github1" src="https://github.com/user-attachments/assets/7042bef8-0b0b-4865-827f-2ffcc6122dba" />
 
 ---
 
